@@ -63,6 +63,7 @@ jobs:
 
   codeql:
     name: CodeQL (${{ matrix.language }})
+    needs: build
     runs-on: ubuntu-latest
     timeout-minutes: 30
     permissions:
