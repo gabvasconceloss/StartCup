@@ -1,3 +1,4 @@
 <resources>
-    <string name="app_name">StartCup</string>
+    <string name="app_name">Start Cup</string>
+    <string name="welcome_title">Bem-vindo ao Start Cup</string>
 </resources>
